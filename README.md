@@ -56,13 +56,13 @@ CP352005_68XXXXXXX-X/
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | - | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF, PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
 | :---: | :--- | :---: | :---: | :---: |
-| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟢 Completed | [ดูใบประกาศ](CERTIFICATE/) |
+| 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | 🟡 In Progress | [ดูใบประกาศ](CERTIFICATE/) |
 
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
 
